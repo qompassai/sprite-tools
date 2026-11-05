@@ -1,3 +1,8 @@
+---
+origin_lane: qompassai
+content_label: sfw
+---
+
 # 2026-10-11 — Overnight campaign pass: all five plugin crates tested green, Lua scripts parse, SCIP indexed, .gitignore created
 
 Facts established during the overnight completion pass (verified on primo):
