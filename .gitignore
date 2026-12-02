@@ -8,3 +8,7 @@ Cargo.lock
 /pilot_defs.json
 /pilot_occurrences.json
 /stats.json
+
+# Nix flake build outputs
+result
+.direnv/
