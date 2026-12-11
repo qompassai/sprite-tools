@@ -26,6 +26,7 @@ sprite-tools/
 │       │   └── c-orig/            # original C sources (kept for reference)
 │       ├── vs-sheet-qa/           # "sheet QA tools" (v1.0.0)
 │       ├── vs-defringe/           # "defringe tools" (v1.0.0)
+│       ├── vs-adopt-pixels/       # "adopt pixels tools" (v1.0.0)
 │       ├── vs-palette-variants/    # "palette variant tools" (v1.0.0)
 │       └── vs-character-creator/   # "character creator" (v1.0.0)
 ├── scripts/
@@ -57,6 +58,10 @@ share nothing but the sprite contract below.
 - **`vs-defringe`** — "defringe tools" (v1.0.0). A filter that removes
   stray semi-transparent and isolated noise pixels — the halo junk that
   AI-generated pixel art tends to leave around silhouettes.
+- **`vs-adopt-pixels`** — "adopt pixels tools" (v1.0.0). A filter that
+  adopts orphan pixels to the modal neighbor color — a Rust port of the
+  Adopt Pixels Aseprite extension (Astropulse, CC-BY-4.0), pixel-exact
+  against the original.
 - **`vs-palette-variants`** — "palette variant tools" (v1.0.0). A
   hue-shift filter that produces alternate palette variants of a sprite
   without touching the artwork itself.
@@ -115,8 +120,9 @@ cargo build --release   # produces target/release/libvs_lightshow.so
 cargo test              # runs the crate's unit tests
 ```
 
-Repeat per plugin — `vs-sheet-qa`, `vs-defringe`, `vs-palette-variants`,
-and `vs-character-creator` follow the same commands. Install a built `.so`
+Repeat per plugin — `vs-sheet-qa`, `vs-defringe`, `vs-adopt-pixels`,
+`vs-palette-variants`, and `vs-character-creator` follow the same
+commands. Install a built `.so`
 into VoidSprite's plugin directory and restart VoidSprite (or reload
 plugins) to pick it up.
 
